@@ -7,6 +7,7 @@ using System.Data.SqlClient;
 using System.Data;
 using System.Windows.Forms;
 using Bunifu.Framework;
+using System.Configuration;
 namespace SMS_
 {
     class DataAccessLayer
@@ -15,7 +16,9 @@ namespace SMS_
         //This constructor initialize sqlConnexion object
         public DataAccessLayer()
         {
-            SqlConnection = new SqlConnection("Server=localhost ; Database=SMS+ ; Integrated security=true");
+            SqlConnection = new SqlConnection("Data Source=localhost;Initial Catalog=SMS+;Integrated Security=TRUE;");
+            //SqlConnection = new SqlConnection(Properties.Settings.Default.SMSConnectionString);
+
 
         }
         //Method for open connection

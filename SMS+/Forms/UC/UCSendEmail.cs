@@ -7,14 +7,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-
+using System.Text.RegularExpressions;
 namespace SMS_.Forms.UC
 {
     public partial class UCSendEmail : UserControl
     {
-        public UCSendEmail()
+        DataTable ext = new DataTable();
+        public UCSendEmail(DataTable dts)
         {
             InitializeComponent();
+            ext = dts;
         }
         DataTable dtSource = new DataTable();
         DataTable dtSend = new DataTable();
@@ -33,12 +35,30 @@ namespace SMS_.Forms.UC
             dtSource = contact.GetAllContact();
             dgvContactSearch.DataSource = dtSource;
             dtSend = dtSource.Clone();
-            foreach (DataGridViewColumn dgvCol in dgvContactSearch.Columns)
+            //foreach (DataGridViewColumn dgvCol in dgvContactSearch.Columns)
+            //{
+            //    if (dgvSend.Visible) dgvSend.Columns.Add((DataGridViewColumn)dgvCol.Clone());
+            //}
+            ClsCompany cm = new ClsCompany();
+            DataTable dtc = new DataTable();
+            dtc = cm.GetAllCompany();
+            cmbCompany.AddItem("Select a Company");
+            foreach (DataRow dr in dtc.Rows)
             {
-                if (dgvSend.Visible) dgvSend.Columns.Add((DataGridViewColumn)dgvCol.Clone());
+                cmbCompany.AddItem(dr["Company Name"].ToString());
             }
+            cmbCompany.selectedIndex = 0;
+            if (ext != null)
+            {
+                this.dtSend = ext;
+            }
+
+            dgvSend.DataSource = dtSend;
             dgvContactSearch.Columns[0].Visible = false;
             dgvSend.Columns[0].Visible = false;
+            dgvContactSearch.Columns[8].Visible = false;
+            dgvSend.Columns[8].Visible = false;
+
         }
 
         private void txtSearch_OnValueChanged(object sender, EventArgs e)
@@ -114,8 +134,41 @@ namespace SMS_.Forms.UC
         
         private void btnSend_Click(object sender, EventArgs e)
         {
-            Class.GmailSend.SendIt();
-            MessageBox.Show("Done");
+            // Class.GmailSend.SendIt();
+            //MessageBox.Show("Done");
+            if (Session.email == null || Session.passwordEmail == null)
+            {
+                MessageBox.Show("Enter a valid gmail in Setting Form and Try again", "Email not valid",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+                SendMail g = new SendMail(dtSend);
+            ClsCompany cm = new ClsCompany();
+            if (cmbCompany.selectedIndex == 0)
+            {
+                g.SendEmailByMass(txtObject.Text, txtSms.Text, -1);
+            }
+            else
+            {
+                g.SendEmailByMass(txtObject.Text, txtSms.Text, cm.GetCompanybyName(cmbCompany.selectedValue.ToString()).CompanyId);
+
+                //g.SendSMSByMass(txtSms.Text, txtObject.Text, cm.GetCompanybyName(cmbCompany.selectedValue.ToString()).CompanyId);
+            }
+            //sms.SendSMSByMass(txtSms.Text,txtObject.Text,)
+        }
+
+        private void btnAddEmail_Click(object sender, EventArgs e)
+        {
+            if (Regex.IsMatch(txtEmail.Text, @"\A(?:[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)\Z", RegexOptions.IgnoreCase))
+            {
+                dtSend.Rows.Add(null, null, null, txtEmail.Text,null, null, null, null, null);
+                dgvSend.DataSource = dtSend;
+                txtEmail.Text = "";
+            }
+            else
+            {
+                MessageBox.Show("This e-mail address is not valid", "Email not valid", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }

@@ -12,6 +12,21 @@
     <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -103,10 +118,9 @@
     <Compile Include="Class\BL\ClsUser.cs" />
     <Compile Include="Class\DAL\DataAccessLayer.cs" />
     <Compile Include="Class\Frm.cs" />
-    <Compile Include="Class\GmailSend.cs" />
+    <Compile Include="Class\SendMail.cs" />
     <Compile Include="Class\SendSMS.cs" />
     <Compile Include="Class\Session.cs" />
-    <Compile Include="Class\WhatsApp.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -143,6 +157,12 @@
     <Compile Include="Forms\MenusUC\UCMenuSegment.Designer.cs">
       <DependentUpon>UCMenuSegment.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\UC\UCAbout.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\UC\UCAbout.Designer.cs">
+      <DependentUpon>UCAbout.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\UC\UCContact\UCContactAdd.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -166,18 +186,6 @@
     </Compile>
     <Compile Include="Forms\UC\UCContact\UCContactUpdateDelete.Designer.cs">
       <DependentUpon>UCContactUpdateDelete.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\UC\UCSendWhatsApp.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Forms\UC\UCSendWhatsApp.Designer.cs">
-      <DependentUpon>UCSendWhatsApp.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\UC\UCExample.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Forms\UC\UCExample.Designer.cs">
-      <DependentUpon>UCExample.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\UC\UCompany.cs">
       <SubType>UserControl</SubType>
@@ -209,6 +217,18 @@
     <Compile Include="Forms\UC\UCSetting.Designer.cs">
       <DependentUpon>UCSetting.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\UC\UCMailMng.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\UC\UCMailMng.Designer.cs">
+      <DependentUpon>UCMailMng.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UC\UCSmsMng.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\UC\UCSmsMng.Designer.cs">
+      <DependentUpon>UCSmsMng.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">
@@ -229,6 +249,9 @@
     <EmbeddedResource Include="Forms\MenusUC\UCMenuSegment.resx">
       <DependentUpon>UCMenuSegment.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UC\UCAbout.resx">
+      <DependentUpon>UCAbout.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\UC\UCContact\UCContactAdd.resx">
       <DependentUpon>UCContactAdd.cs</DependentUpon>
     </EmbeddedResource>
@@ -240,12 +263,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\UC\UCContact\UCContactUpdateDelete.resx">
       <DependentUpon>UCContactUpdateDelete.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\UC\UCSendWhatsApp.resx">
-      <DependentUpon>UCSendWhatsApp.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\UC\UCExample.resx">
-      <DependentUpon>UCExample.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\UC\UCompany.resx">
       <DependentUpon>UCompany.cs</DependentUpon>
@@ -262,6 +279,12 @@
     <EmbeddedResource Include="Forms\UC\UCSetting.resx">
       <DependentUpon>UCSetting.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UC\UCMailMng.resx">
+      <DependentUpon>UCMailMng.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UC\UCSmsMng.resx">
+      <DependentUpon>UCSmsMng.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -273,9 +296,6 @@
       <DesignTime>True</DesignTime>
     </Compile>
     <None Include="ClassDiagram1.cd" />
-    <None Include="client_secret.json.json">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -397,6 +417,28 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Double Up_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\High Importance_48px.png" />
+    <None Include="Resources\WhatsApp_48px1.png" />
+    <None Include="Resources\Gmail_96px_1.png" />
+    <None Include="Resources\LinkedIn_96px.png" />
+    <None Include="Resources\Gmail_96px_3.png" />
+    <None Include="Resources\Facebook_96px_1.png" />
+    <None Include="Resources\Domain_96px_1.png" />
+    <None Include="Resources\Phone_96px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

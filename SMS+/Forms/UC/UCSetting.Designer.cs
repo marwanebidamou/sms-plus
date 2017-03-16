@@ -29,9 +29,13 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(UCSetting));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panelAddUser = new System.Windows.Forms.Panel();
+            this.bunifuCustomLabel10 = new ns1.BunifuCustomLabel();
+            this.isAdmin = new ns1.BunifuCheckbox();
+            this.bunifuCustomLabel9 = new ns1.BunifuCustomLabel();
+            this.isActif = new ns1.BunifuCheckbox();
             this.bunifuCustomLabel5 = new ns1.BunifuCustomLabel();
             this.txtRPassword = new ns1.BunifuMetroTextbox();
             this.btnAddContact = new ns1.BunifuThinButton2();
@@ -49,15 +53,18 @@
             this.btnSave = new ns1.BunifuThinButton2();
             this.cmbModem = new System.Windows.Forms.ComboBox();
             this.panelUserMng = new System.Windows.Forms.Panel();
-            this.isActif = new ns1.BunifuCheckbox();
-            this.bunifuCustomLabel9 = new ns1.BunifuCustomLabel();
-            this.bunifuCustomLabel10 = new ns1.BunifuCustomLabel();
-            this.isAdmin = new ns1.BunifuCheckbox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.btnSaveEmail = new ns1.BunifuThinButton2();
+            this.bunifuCustomLabel11 = new ns1.BunifuCustomLabel();
+            this.txtPasswordSEmail = new ns1.BunifuMetroTextbox();
+            this.bunifuCustomLabel7 = new ns1.BunifuCustomLabel();
+            this.txtSelectedEmail = new ns1.BunifuMetroTextbox();
             this.panelAddUser.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
             this.panelUserMng.SuspendLayout();
             this.groupBox1.SuspendLayout();
+            this.groupBox2.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelAddUser
@@ -83,6 +90,52 @@
             this.panelAddUser.Name = "panelAddUser";
             this.panelAddUser.Size = new System.Drawing.Size(453, 511);
             this.panelAddUser.TabIndex = 5;
+            // 
+            // bunifuCustomLabel10
+            // 
+            this.bunifuCustomLabel10.AutoSize = true;
+            this.bunifuCustomLabel10.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel10.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel10.Location = new System.Drawing.Point(249, 386);
+            this.bunifuCustomLabel10.Name = "bunifuCustomLabel10";
+            this.bunifuCustomLabel10.Size = new System.Drawing.Size(50, 17);
+            this.bunifuCustomLabel10.TabIndex = 14;
+            this.bunifuCustomLabel10.Text = "Admin";
+            // 
+            // isAdmin
+            // 
+            this.isAdmin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
+            this.isAdmin.ChechedOffColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
+            this.isAdmin.Checked = false;
+            this.isAdmin.CheckedOnColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.isAdmin.ForeColor = System.Drawing.Color.White;
+            this.isAdmin.Location = new System.Drawing.Point(302, 385);
+            this.isAdmin.Name = "isAdmin";
+            this.isAdmin.Size = new System.Drawing.Size(20, 20);
+            this.isAdmin.TabIndex = 13;
+            // 
+            // bunifuCustomLabel9
+            // 
+            this.bunifuCustomLabel9.AutoSize = true;
+            this.bunifuCustomLabel9.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel9.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel9.Location = new System.Drawing.Point(121, 386);
+            this.bunifuCustomLabel9.Name = "bunifuCustomLabel9";
+            this.bunifuCustomLabel9.Size = new System.Drawing.Size(37, 17);
+            this.bunifuCustomLabel9.TabIndex = 12;
+            this.bunifuCustomLabel9.Text = "Actif";
+            // 
+            // isActif
+            // 
+            this.isActif.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
+            this.isActif.ChechedOffColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
+            this.isActif.Checked = false;
+            this.isActif.CheckedOnColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.isActif.ForeColor = System.Drawing.Color.White;
+            this.isActif.Location = new System.Drawing.Point(161, 385);
+            this.isActif.Name = "isActif";
+            this.isActif.Size = new System.Drawing.Size(20, 20);
+            this.isActif.TabIndex = 11;
             // 
             // bunifuCustomLabel5
             // 
@@ -265,20 +318,20 @@
             // 
             this.dgvUsers.AllowUserToAddRows = false;
             this.dgvUsers.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.dgvUsers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dgvUsers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvUsers.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvUsers.BackgroundColor = System.Drawing.Color.Gainsboro;
             this.dgvUsers.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvUsers.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = System.Drawing.Color.Gainsboro;
-            dataGridViewCellStyle6.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
-            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvUsers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.Gainsboro;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvUsers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvUsers.DoubleBuffered = true;
             this.dgvUsers.EnableHeadersVisualStyles = false;
@@ -347,74 +400,127 @@
             this.panelUserMng.Controls.Add(this.bunifuCustomLabel8);
             this.panelUserMng.Controls.Add(this.btnSave);
             this.panelUserMng.Controls.Add(this.dgvUsers);
-            this.panelUserMng.Location = new System.Drawing.Point(74, 149);
+            this.panelUserMng.Location = new System.Drawing.Point(74, 165);
             this.panelUserMng.Name = "panelUserMng";
             this.panelUserMng.Size = new System.Drawing.Size(646, 384);
             this.panelUserMng.TabIndex = 45;
-            // 
-            // isActif
-            // 
-            this.isActif.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
-            this.isActif.ChechedOffColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
-            this.isActif.Checked = false;
-            this.isActif.CheckedOnColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.isActif.ForeColor = System.Drawing.Color.White;
-            this.isActif.Location = new System.Drawing.Point(161, 385);
-            this.isActif.Name = "isActif";
-            this.isActif.Size = new System.Drawing.Size(20, 20);
-            this.isActif.TabIndex = 11;
-            // 
-            // bunifuCustomLabel9
-            // 
-            this.bunifuCustomLabel9.AutoSize = true;
-            this.bunifuCustomLabel9.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuCustomLabel9.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuCustomLabel9.Location = new System.Drawing.Point(121, 386);
-            this.bunifuCustomLabel9.Name = "bunifuCustomLabel9";
-            this.bunifuCustomLabel9.Size = new System.Drawing.Size(37, 17);
-            this.bunifuCustomLabel9.TabIndex = 12;
-            this.bunifuCustomLabel9.Text = "Actif";
-            // 
-            // bunifuCustomLabel10
-            // 
-            this.bunifuCustomLabel10.AutoSize = true;
-            this.bunifuCustomLabel10.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuCustomLabel10.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuCustomLabel10.Location = new System.Drawing.Point(249, 386);
-            this.bunifuCustomLabel10.Name = "bunifuCustomLabel10";
-            this.bunifuCustomLabel10.Size = new System.Drawing.Size(50, 17);
-            this.bunifuCustomLabel10.TabIndex = 14;
-            this.bunifuCustomLabel10.Text = "Admin";
-            // 
-            // isAdmin
-            // 
-            this.isAdmin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
-            this.isAdmin.ChechedOffColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(135)))), ((int)(((byte)(140)))));
-            this.isAdmin.Checked = false;
-            this.isAdmin.CheckedOnColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.isAdmin.ForeColor = System.Drawing.Color.White;
-            this.isAdmin.Location = new System.Drawing.Point(302, 385);
-            this.isAdmin.Name = "isAdmin";
-            this.isAdmin.Size = new System.Drawing.Size(20, 20);
-            this.isAdmin.TabIndex = 13;
             // 
             // groupBox1
             // 
             this.groupBox1.Controls.Add(this.cmbModem);
             this.groupBox1.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.ForeColor = System.Drawing.Color.Gainsboro;
-            this.groupBox1.Location = new System.Drawing.Point(138, 39);
+            this.groupBox1.Location = new System.Drawing.Point(74, 39);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(316, 100);
             this.groupBox1.TabIndex = 46;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Selected Modem";
             // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.btnSaveEmail);
+            this.groupBox2.Controls.Add(this.bunifuCustomLabel11);
+            this.groupBox2.Controls.Add(this.txtPasswordSEmail);
+            this.groupBox2.Controls.Add(this.bunifuCustomLabel7);
+            this.groupBox2.Controls.Add(this.txtSelectedEmail);
+            this.groupBox2.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox2.ForeColor = System.Drawing.Color.Gainsboro;
+            this.groupBox2.Location = new System.Drawing.Point(404, 43);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(366, 116);
+            this.groupBox2.TabIndex = 47;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Selected Email";
+            // 
+            // btnSaveEmail
+            // 
+            this.btnSaveEmail.ActiveBorderThickness = 1;
+            this.btnSaveEmail.ActiveCornerRadius = 1;
+            this.btnSaveEmail.ActiveFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.btnSaveEmail.ActiveForecolor = System.Drawing.Color.White;
+            this.btnSaveEmail.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.btnSaveEmail.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(61)))));
+            this.btnSaveEmail.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnSaveEmail.BackgroundImage")));
+            this.btnSaveEmail.ButtonText = "SAVE";
+            this.btnSaveEmail.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSaveEmail.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSaveEmail.ForeColor = System.Drawing.Color.SeaGreen;
+            this.btnSaveEmail.IdleBorderThickness = 1;
+            this.btnSaveEmail.IdleCornerRadius = 1;
+            this.btnSaveEmail.IdleFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.btnSaveEmail.IdleForecolor = System.Drawing.Color.White;
+            this.btnSaveEmail.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.btnSaveEmail.Location = new System.Drawing.Point(284, 23);
+            this.btnSaveEmail.Margin = new System.Windows.Forms.Padding(5);
+            this.btnSaveEmail.Name = "btnSaveEmail";
+            this.btnSaveEmail.Size = new System.Drawing.Size(74, 73);
+            this.btnSaveEmail.TabIndex = 7;
+            this.btnSaveEmail.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnSaveEmail.Click += new System.EventHandler(this.btnSaveEmail_Click);
+            // 
+            // bunifuCustomLabel11
+            // 
+            this.bunifuCustomLabel11.AutoSize = true;
+            this.bunifuCustomLabel11.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel11.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel11.Location = new System.Drawing.Point(6, 66);
+            this.bunifuCustomLabel11.Name = "bunifuCustomLabel11";
+            this.bunifuCustomLabel11.Size = new System.Drawing.Size(69, 17);
+            this.bunifuCustomLabel11.TabIndex = 6;
+            this.bunifuCustomLabel11.Text = "Password";
+            // 
+            // txtPasswordSEmail
+            // 
+            this.txtPasswordSEmail.BorderColorFocused = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.txtPasswordSEmail.BorderColorIdle = System.Drawing.Color.DarkGray;
+            this.txtPasswordSEmail.BorderColorMouseHover = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.txtPasswordSEmail.BorderThickness = 2;
+            this.txtPasswordSEmail.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtPasswordSEmail.Font = new System.Drawing.Font("Century Gothic", 9.75F);
+            this.txtPasswordSEmail.ForeColor = System.Drawing.Color.Silver;
+            this.txtPasswordSEmail.isPassword = true;
+            this.txtPasswordSEmail.Location = new System.Drawing.Point(81, 63);
+            this.txtPasswordSEmail.Margin = new System.Windows.Forms.Padding(4);
+            this.txtPasswordSEmail.Name = "txtPasswordSEmail";
+            this.txtPasswordSEmail.Size = new System.Drawing.Size(189, 44);
+            this.txtPasswordSEmail.TabIndex = 5;
+            this.txtPasswordSEmail.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            // 
+            // bunifuCustomLabel7
+            // 
+            this.bunifuCustomLabel7.AutoSize = true;
+            this.bunifuCustomLabel7.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel7.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel7.Location = new System.Drawing.Point(30, 23);
+            this.bunifuCustomLabel7.Name = "bunifuCustomLabel7";
+            this.bunifuCustomLabel7.Size = new System.Drawing.Size(45, 17);
+            this.bunifuCustomLabel7.TabIndex = 4;
+            this.bunifuCustomLabel7.Text = "E-Mail";
+            // 
+            // txtSelectedEmail
+            // 
+            this.txtSelectedEmail.BorderColorFocused = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.txtSelectedEmail.BorderColorIdle = System.Drawing.Color.DarkGray;
+            this.txtSelectedEmail.BorderColorMouseHover = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.txtSelectedEmail.BorderThickness = 2;
+            this.txtSelectedEmail.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtSelectedEmail.Font = new System.Drawing.Font("Century Gothic", 9.75F);
+            this.txtSelectedEmail.ForeColor = System.Drawing.Color.Silver;
+            this.txtSelectedEmail.isPassword = false;
+            this.txtSelectedEmail.Location = new System.Drawing.Point(81, 18);
+            this.txtSelectedEmail.Margin = new System.Windows.Forms.Padding(4);
+            this.txtSelectedEmail.Name = "txtSelectedEmail";
+            this.txtSelectedEmail.Size = new System.Drawing.Size(189, 44);
+            this.txtSelectedEmail.TabIndex = 3;
+            this.txtSelectedEmail.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            // 
             // UCSetting
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(61)))));
+            this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.panelUserMng);
             this.Controls.Add(this.panelAddUser);
@@ -427,6 +533,8 @@
             this.panelUserMng.ResumeLayout(false);
             this.panelUserMng.PerformLayout();
             this.groupBox1.ResumeLayout(false);
+            this.groupBox2.ResumeLayout(false);
+            this.groupBox2.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -456,5 +564,11 @@
         private ns1.BunifuCustomLabel bunifuCustomLabel9;
         private ns1.BunifuCheckbox isActif;
         private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private ns1.BunifuCustomLabel bunifuCustomLabel11;
+        private ns1.BunifuMetroTextbox txtPasswordSEmail;
+        private ns1.BunifuCustomLabel bunifuCustomLabel7;
+        private ns1.BunifuMetroTextbox txtSelectedEmail;
+        private ns1.BunifuThinButton2 btnSaveEmail;
     }
 }

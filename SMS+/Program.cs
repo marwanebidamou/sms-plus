@@ -18,7 +18,16 @@ namespace SMS_
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Forms.frmSignUp());
+            try
+            {
+                Application.Run(new Forms.frmSignUp());
+            }
+            catch
+            {
+                MessageBox.Show("Oops! Something went wrong.", "Unknow Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+            }
+
         }
     }
 }

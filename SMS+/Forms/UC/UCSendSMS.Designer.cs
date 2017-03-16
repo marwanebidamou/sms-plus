@@ -52,6 +52,8 @@
             this.bunifuCustomLabel4 = new ns1.BunifuCustomLabel();
             this.txtTel = new System.Windows.Forms.MaskedTextBox();
             this.btnAddNumberPhone = new ns1.BunifuThinButton2();
+            this.bunifuCustomLabel5 = new ns1.BunifuCustomLabel();
+            this.cmbCompany = new ns1.BunifuDropdown();
             this.SlideA.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.btnRemoveOne)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnRemoveAll)).BeginInit();
@@ -68,7 +70,7 @@
             this.SlideA.Controls.Add(this.txtSms);
             this.SlideA.Controls.Add(this.bunifuCustomLabel2);
             this.SlideA.ForeColor = System.Drawing.Color.DarkGray;
-            this.SlideA.Location = new System.Drawing.Point(302, 26);
+            this.SlideA.Location = new System.Drawing.Point(287, 26);
             this.SlideA.Name = "SlideA";
             this.SlideA.Size = new System.Drawing.Size(713, 248);
             this.SlideA.TabIndex = 6;
@@ -332,7 +334,7 @@
             this.bunifuCustomLabel4.AutoSize = true;
             this.bunifuCustomLabel4.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuCustomLabel4.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuCustomLabel4.Location = new System.Drawing.Point(1039, 212);
+            this.bunifuCustomLabel4.Location = new System.Drawing.Point(1030, 212);
             this.bunifuCustomLabel4.Name = "bunifuCustomLabel4";
             this.bunifuCustomLabel4.Size = new System.Drawing.Size(137, 17);
             this.bunifuCustomLabel4.TabIndex = 76;
@@ -375,11 +377,40 @@
             this.btnAddNumberPhone.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.btnAddNumberPhone.Click += new System.EventHandler(this.btnAddNumberPhone_Click);
             // 
+            // bunifuCustomLabel5
+            // 
+            this.bunifuCustomLabel5.AutoSize = true;
+            this.bunifuCustomLabel5.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel5.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel5.Location = new System.Drawing.Point(1030, 137);
+            this.bunifuCustomLabel5.Name = "bunifuCustomLabel5";
+            this.bunifuCustomLabel5.Size = new System.Drawing.Size(73, 17);
+            this.bunifuCustomLabel5.TabIndex = 80;
+            this.bunifuCustomLabel5.Text = "Company";
+            // 
+            // cmbCompany
+            // 
+            this.cmbCompany.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.cmbCompany.BorderRadius = 3;
+            this.cmbCompany.Font = new System.Drawing.Font("Century Gothic", 9.75F);
+            this.cmbCompany.ForeColor = System.Drawing.Color.Silver;
+            this.cmbCompany.Items = new string[0];
+            this.cmbCompany.Location = new System.Drawing.Point(1033, 158);
+            this.cmbCompany.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbCompany.Name = "cmbCompany";
+            this.cmbCompany.NomalColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.cmbCompany.onHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.cmbCompany.selectedIndex = -1;
+            this.cmbCompany.Size = new System.Drawing.Size(213, 36);
+            this.cmbCompany.TabIndex = 79;
+            // 
             // UCSendSMS
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(61)))));
+            this.Controls.Add(this.bunifuCustomLabel5);
+            this.Controls.Add(this.cmbCompany);
             this.Controls.Add(this.btnAddNumberPhone);
             this.Controls.Add(this.txtTel);
             this.Controls.Add(this.bunifuCustomLabel4);
@@ -432,5 +463,7 @@
         private ns1.BunifuCustomLabel bunifuCustomLabel4;
         private System.Windows.Forms.MaskedTextBox txtTel;
         private ns1.BunifuThinButton2 btnAddNumberPhone;
+        private ns1.BunifuCustomLabel bunifuCustomLabel5;
+        private ns1.BunifuDropdown cmbCompany;
     }
 }

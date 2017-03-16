@@ -60,8 +60,16 @@ namespace SMS_
             this.SmsText = SmsText;
             this.DateOfCreation = DateOfCreation;
         }
-        
-        
+        public ClsSms(int UserId, int ContactId, String SmsSubject, String SmsText, DateTime DateOfCreation)
+        {
+            this.user = user.GetUserById(UserId);
+            this.contact = contact.GetContactByID(ContactId);
+            this.SmsSubject = SmsSubject;
+            this.SmsText = SmsText;
+            this.DateOfCreation = DateOfCreation;
+        }
+
+
         public int AddSms(ClsSms SmsS)
         {
             int result;

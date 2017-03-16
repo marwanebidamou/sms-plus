@@ -29,10 +29,10 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(UCSendEmail));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
             this.SlideA = new System.Windows.Forms.Panel();
             this.bunifuCustomLabel1 = new ns1.BunifuCustomLabel();
             this.txtObject = new ns1.BunifuMetroTextbox();
@@ -49,6 +49,11 @@
             this.btnSendAll = new ns1.BunifuImageButton();
             this.btnSendOne = new ns1.BunifuImageButton();
             this.dgvContactSearch = new ns1.BunifuCustomDataGrid();
+            this.bunifuCustomLabel5 = new ns1.BunifuCustomLabel();
+            this.cmbCompany = new ns1.BunifuDropdown();
+            this.btnAddEmail = new ns1.BunifuThinButton2();
+            this.bunifuCustomLabel4 = new ns1.BunifuCustomLabel();
+            this.txtEmail = new ns1.BunifuMetroTextbox();
             this.SlideA.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvSend)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnRemoveOne)).BeginInit();
@@ -207,20 +212,20 @@
             // 
             this.dgvSend.AllowUserToAddRows = false;
             this.dgvSend.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.dgvSend.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dgvSend.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvSend.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvSend.BackgroundColor = System.Drawing.Color.Gainsboro;
             this.dgvSend.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvSend.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.Gainsboro;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvSend.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.Gainsboro;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvSend.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
             this.dgvSend.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvSend.DoubleBuffered = true;
             this.dgvSend.EnableHeadersVisualStyles = false;
@@ -295,20 +300,20 @@
             // 
             this.dgvContactSearch.AllowUserToAddRows = false;
             this.dgvContactSearch.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.dgvContactSearch.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dgvContactSearch.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
             this.dgvContactSearch.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvContactSearch.BackgroundColor = System.Drawing.Color.Gainsboro;
             this.dgvContactSearch.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvContactSearch.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = System.Drawing.Color.Gainsboro;
-            dataGridViewCellStyle4.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
-            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvContactSearch.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = System.Drawing.Color.Gainsboro;
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvContactSearch.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
             this.dgvContactSearch.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvContactSearch.DoubleBuffered = true;
             this.dgvContactSearch.EnableHeadersVisualStyles = false;
@@ -323,11 +328,97 @@
             this.dgvContactSearch.Size = new System.Drawing.Size(600, 200);
             this.dgvContactSearch.TabIndex = 80;
             // 
+            // bunifuCustomLabel5
+            // 
+            this.bunifuCustomLabel5.AutoSize = true;
+            this.bunifuCustomLabel5.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel5.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel5.Location = new System.Drawing.Point(1018, 141);
+            this.bunifuCustomLabel5.Name = "bunifuCustomLabel5";
+            this.bunifuCustomLabel5.Size = new System.Drawing.Size(73, 17);
+            this.bunifuCustomLabel5.TabIndex = 85;
+            this.bunifuCustomLabel5.Text = "Company";
+            // 
+            // cmbCompany
+            // 
+            this.cmbCompany.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.cmbCompany.BorderRadius = 3;
+            this.cmbCompany.Font = new System.Drawing.Font("Century Gothic", 9.75F);
+            this.cmbCompany.ForeColor = System.Drawing.Color.Silver;
+            this.cmbCompany.Items = new string[0];
+            this.cmbCompany.Location = new System.Drawing.Point(1021, 162);
+            this.cmbCompany.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbCompany.Name = "cmbCompany";
+            this.cmbCompany.NomalColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.cmbCompany.onHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.cmbCompany.selectedIndex = -1;
+            this.cmbCompany.Size = new System.Drawing.Size(213, 36);
+            this.cmbCompany.TabIndex = 84;
+            // 
+            // btnAddEmail
+            // 
+            this.btnAddEmail.ActiveBorderThickness = 1;
+            this.btnAddEmail.ActiveCornerRadius = 1;
+            this.btnAddEmail.ActiveFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.btnAddEmail.ActiveForecolor = System.Drawing.Color.White;
+            this.btnAddEmail.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.btnAddEmail.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(61)))));
+            this.btnAddEmail.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnAddEmail.BackgroundImage")));
+            this.btnAddEmail.ButtonText = "Add";
+            this.btnAddEmail.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAddEmail.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAddEmail.ForeColor = System.Drawing.Color.SeaGreen;
+            this.btnAddEmail.IdleBorderThickness = 1;
+            this.btnAddEmail.IdleCornerRadius = 1;
+            this.btnAddEmail.IdleFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.btnAddEmail.IdleForecolor = System.Drawing.Color.White;
+            this.btnAddEmail.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.btnAddEmail.Location = new System.Drawing.Point(1177, 229);
+            this.btnAddEmail.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnAddEmail.Name = "btnAddEmail";
+            this.btnAddEmail.Size = new System.Drawing.Size(57, 35);
+            this.btnAddEmail.TabIndex = 83;
+            this.btnAddEmail.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnAddEmail.Click += new System.EventHandler(this.btnAddEmail_Click);
+            // 
+            // bunifuCustomLabel4
+            // 
+            this.bunifuCustomLabel4.AutoSize = true;
+            this.bunifuCustomLabel4.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuCustomLabel4.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuCustomLabel4.Location = new System.Drawing.Point(1018, 216);
+            this.bunifuCustomLabel4.Name = "bunifuCustomLabel4";
+            this.bunifuCustomLabel4.Size = new System.Drawing.Size(74, 17);
+            this.bunifuCustomLabel4.TabIndex = 81;
+            this.bunifuCustomLabel4.Text = "Add Email";
+            // 
+            // txtEmail
+            // 
+            this.txtEmail.BorderColorFocused = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.txtEmail.BorderColorIdle = System.Drawing.Color.DarkGray;
+            this.txtEmail.BorderColorMouseHover = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
+            this.txtEmail.BorderThickness = 2;
+            this.txtEmail.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtEmail.Font = new System.Drawing.Font("Century Gothic", 9.75F);
+            this.txtEmail.ForeColor = System.Drawing.Color.Silver;
+            this.txtEmail.isPassword = false;
+            this.txtEmail.Location = new System.Drawing.Point(1021, 231);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(4);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(153, 30);
+            this.txtEmail.TabIndex = 10;
+            this.txtEmail.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            // 
             // UCSendEmail
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(61)))));
+            this.Controls.Add(this.txtEmail);
+            this.Controls.Add(this.bunifuCustomLabel5);
+            this.Controls.Add(this.cmbCompany);
+            this.Controls.Add(this.btnAddEmail);
+            this.Controls.Add(this.bunifuCustomLabel4);
             this.Controls.Add(this.dgvContactSearch);
             this.Controls.Add(this.dgvSend);
             this.Controls.Add(this.SlideA);
@@ -374,5 +465,10 @@
         private ns1.BunifuImageButton btnSendAll;
         private ns1.BunifuImageButton btnSendOne;
         private ns1.BunifuCustomDataGrid dgvContactSearch;
+        private ns1.BunifuCustomLabel bunifuCustomLabel5;
+        private ns1.BunifuDropdown cmbCompany;
+        private ns1.BunifuThinButton2 btnAddEmail;
+        private ns1.BunifuCustomLabel bunifuCustomLabel4;
+        private ns1.BunifuMetroTextbox txtEmail;
     }
 }

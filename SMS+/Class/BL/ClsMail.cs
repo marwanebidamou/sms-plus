@@ -84,6 +84,13 @@ namespace SMS_
             this.DateOfCreation = DateOfCreation;
         }
 
+        public ClsMail(int UserId, int ContactId, String MailSubject, String MailBody)
+        {
+            this.user = user.GetUserById(UserId);
+            this.contact = contact.GetContactByID(ContactId);
+            this.MailSubject = MailSubject;
+            this.MailBody = MailBody;
+        }
 
         public int AddMail(ClsMail Maill)
         {

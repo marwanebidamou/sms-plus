@@ -36,7 +36,6 @@
             this.btnSaveIntoSegment = new ns1.BunifuThinButton2();
             this.groubBoxSendBtns = new System.Windows.Forms.GroupBox();
             this.btnSendSMS = new ns1.BunifuThinButton2();
-            this.btnSendWhatsApp = new ns1.BunifuThinButton2();
             this.btnSendEmail = new ns1.BunifuThinButton2();
             this.bunifuCustomLabel20 = new ns1.BunifuCustomLabel();
             this.txtSearch = new ns1.BunifuMetroTextbox();
@@ -110,7 +109,6 @@
             // groubBoxSendBtns
             // 
             this.groubBoxSendBtns.Controls.Add(this.btnSendSMS);
-            this.groubBoxSendBtns.Controls.Add(this.btnSendWhatsApp);
             this.groubBoxSendBtns.Controls.Add(this.btnSendEmail);
             this.groubBoxSendBtns.Font = new System.Drawing.Font("Century Gothic", 12F);
             this.groubBoxSendBtns.ForeColor = System.Drawing.Color.LightGray;
@@ -142,35 +140,10 @@
             this.btnSendSMS.Location = new System.Drawing.Point(8, 28);
             this.btnSendSMS.Margin = new System.Windows.Forms.Padding(5);
             this.btnSendSMS.Name = "btnSendSMS";
-            this.btnSendSMS.Size = new System.Drawing.Size(270, 59);
+            this.btnSendSMS.Size = new System.Drawing.Size(270, 97);
             this.btnSendSMS.TabIndex = 7;
             this.btnSendSMS.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.btnSendSMS.Click += new System.EventHandler(this.btnSendSMS_Click);
-            // 
-            // btnSendWhatsApp
-            // 
-            this.btnSendWhatsApp.ActiveBorderThickness = 1;
-            this.btnSendWhatsApp.ActiveCornerRadius = 1;
-            this.btnSendWhatsApp.ActiveFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.btnSendWhatsApp.ActiveForecolor = System.Drawing.Color.White;
-            this.btnSendWhatsApp.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.btnSendWhatsApp.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(60)))));
-            this.btnSendWhatsApp.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnSendWhatsApp.BackgroundImage")));
-            this.btnSendWhatsApp.ButtonText = "SEND WHATSAPP";
-            this.btnSendWhatsApp.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnSendWhatsApp.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSendWhatsApp.ForeColor = System.Drawing.Color.SeaGreen;
-            this.btnSendWhatsApp.IdleBorderThickness = 1;
-            this.btnSendWhatsApp.IdleCornerRadius = 1;
-            this.btnSendWhatsApp.IdleFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
-            this.btnSendWhatsApp.IdleForecolor = System.Drawing.Color.White;
-            this.btnSendWhatsApp.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
-            this.btnSendWhatsApp.Location = new System.Drawing.Point(8, 158);
-            this.btnSendWhatsApp.Margin = new System.Windows.Forms.Padding(5);
-            this.btnSendWhatsApp.Name = "btnSendWhatsApp";
-            this.btnSendWhatsApp.Size = new System.Drawing.Size(270, 59);
-            this.btnSendWhatsApp.TabIndex = 22;
-            this.btnSendWhatsApp.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btnSendEmail
             // 
@@ -190,12 +163,13 @@
             this.btnSendEmail.IdleFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
             this.btnSendEmail.IdleForecolor = System.Drawing.Color.White;
             this.btnSendEmail.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(177)))), ((int)(((byte)(136)))));
-            this.btnSendEmail.Location = new System.Drawing.Point(8, 93);
+            this.btnSendEmail.Location = new System.Drawing.Point(8, 125);
             this.btnSendEmail.Margin = new System.Windows.Forms.Padding(5);
             this.btnSendEmail.Name = "btnSendEmail";
-            this.btnSendEmail.Size = new System.Drawing.Size(270, 59);
+            this.btnSendEmail.Size = new System.Drawing.Size(270, 97);
             this.btnSendEmail.TabIndex = 21;
             this.btnSendEmail.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnSendEmail.Click += new System.EventHandler(this.btnSendEmail_Click);
             // 
             // bunifuCustomLabel20
             // 
@@ -333,7 +307,6 @@
         private ns1.BunifuThinButton2 btnSaveIntoSegment;
         private System.Windows.Forms.GroupBox groubBoxSendBtns;
         private ns1.BunifuThinButton2 btnSendSMS;
-        private ns1.BunifuThinButton2 btnSendWhatsApp;
         private ns1.BunifuThinButton2 btnSendEmail;
         private ns1.BunifuCustomLabel bunifuCustomLabel20;
         private ns1.BunifuMetroTextbox txtSearch;

@@ -230,14 +230,14 @@
             this.dtpBirthday.BorderRadius = 0;
             this.dtpBirthday.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.dtpBirthday.ForeColor = System.Drawing.Color.White;
-            this.dtpBirthday.Format = System.Windows.Forms.DateTimePickerFormat.Long;
+            this.dtpBirthday.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtpBirthday.FormatCustom = null;
             this.dtpBirthday.Location = new System.Drawing.Point(12, 360);
             this.dtpBirthday.Margin = new System.Windows.Forms.Padding(4);
             this.dtpBirthday.Name = "dtpBirthday";
             this.dtpBirthday.Size = new System.Drawing.Size(387, 44);
             this.dtpBirthday.TabIndex = 64;
-            this.dtpBirthday.Value = new System.DateTime(2017, 2, 13, 1, 55, 59, 693);
+            this.dtpBirthday.Value = new System.DateTime(1990, 1, 1, 0, 0, 0, 0);
             // 
             // bunifuCustomLabel13
             // 

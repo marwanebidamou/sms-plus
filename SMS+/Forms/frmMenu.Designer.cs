@@ -29,10 +29,10 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            BunifuAnimatorNS.Animation animation14 = new BunifuAnimatorNS.Animation();
-            BunifuAnimatorNS.Animation animation13 = new BunifuAnimatorNS.Animation();
+            BunifuAnimatorNS.Animation animation4 = new BunifuAnimatorNS.Animation();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMenu));
-            BunifuAnimatorNS.Animation animation15 = new BunifuAnimatorNS.Animation();
+            BunifuAnimatorNS.Animation animation5 = new BunifuAnimatorNS.Animation();
+            BunifuAnimatorNS.Animation animation6 = new BunifuAnimatorNS.Animation();
             this.bunifuElipse1 = new ns1.BunifuElipse(this.components);
             this.bunifuDragControl1 = new ns1.BunifuDragControl(this.components);
             this.header = new System.Windows.Forms.Panel();
@@ -40,15 +40,15 @@
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.bunifuCustomLabel1 = new ns1.BunifuCustomLabel();
             this.panelMenu = new System.Windows.Forms.Panel();
+            this.btnSmsMng = new ns1.BunifuFlatButton();
+            this.btnEmailMng = new ns1.BunifuFlatButton();
+            this.bunifuFlatButton1 = new ns1.BunifuFlatButton();
             this.btnMenu = new ns1.BunifuImageButton();
             this.logo = new System.Windows.Forms.PictureBox();
-            this.btnSendWhatsAppMsg = new ns1.BunifuFlatButton();
             this.btnContactMng = new ns1.BunifuFlatButton();
             this.btnSetting = new ns1.BunifuFlatButton();
-            this.btnSmsMng = new ns1.BunifuFlatButton();
             this.btnSendMail = new ns1.BunifuFlatButton();
             this.btnCompanyMng = new ns1.BunifuFlatButton();
-            this.btnEmailMng = new ns1.BunifuFlatButton();
             this.btnSendSms = new ns1.BunifuFlatButton();
             this.btnSegmentMng = new ns1.BunifuFlatButton();
             this.PanelAnimator = new BunifuAnimatorNS.BunifuTransition(this.components);
@@ -87,7 +87,7 @@
             this.header.Dock = System.Windows.Forms.DockStyle.Top;
             this.header.Location = new System.Drawing.Point(0, 0);
             this.header.Name = "header";
-            this.header.Size = new System.Drawing.Size(1307, 39);
+            this.header.Size = new System.Drawing.Size(1305, 39);
             this.header.TabIndex = 11;
             this.header.Paint += new System.Windows.Forms.PaintEventHandler(this.header_Paint);
             // 
@@ -138,15 +138,15 @@
             // panelMenu
             // 
             this.panelMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.panelMenu.Controls.Add(this.btnSmsMng);
+            this.panelMenu.Controls.Add(this.btnEmailMng);
+            this.panelMenu.Controls.Add(this.bunifuFlatButton1);
             this.panelMenu.Controls.Add(this.btnMenu);
             this.panelMenu.Controls.Add(this.logo);
-            this.panelMenu.Controls.Add(this.btnSendWhatsAppMsg);
             this.panelMenu.Controls.Add(this.btnContactMng);
             this.panelMenu.Controls.Add(this.btnSetting);
-            this.panelMenu.Controls.Add(this.btnSmsMng);
             this.panelMenu.Controls.Add(this.btnSendMail);
             this.panelMenu.Controls.Add(this.btnCompanyMng);
-            this.panelMenu.Controls.Add(this.btnEmailMng);
             this.panelMenu.Controls.Add(this.btnSendSms);
             this.panelMenu.Controls.Add(this.btnSegmentMng);
             this.PanelAnimator.SetDecoration(this.panelMenu, BunifuAnimatorNS.DecorationType.None);
@@ -157,6 +157,129 @@
             this.panelMenu.Name = "panelMenu";
             this.panelMenu.Size = new System.Drawing.Size(278, 567);
             this.panelMenu.TabIndex = 12;
+            // 
+            // btnSmsMng
+            // 
+            this.btnSmsMng.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
+            this.btnSmsMng.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnSmsMng.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.btnSmsMng.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnSmsMng.BorderRadius = 0;
+            this.btnSmsMng.ButtonText = "              SMS Management";
+            this.btnSmsMng.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.PanelAnimator2.SetDecoration(this.btnSmsMng, BunifuAnimatorNS.DecorationType.None);
+            this.LogoAnimator.SetDecoration(this.btnSmsMng, BunifuAnimatorNS.DecorationType.None);
+            this.PanelAnimator.SetDecoration(this.btnSmsMng, BunifuAnimatorNS.DecorationType.None);
+            this.btnSmsMng.DisabledColor = System.Drawing.Color.Gray;
+            this.btnSmsMng.Iconcolor = System.Drawing.Color.Transparent;
+            this.btnSmsMng.Iconimage = global::SMS_.Properties.Resources.SMS_48px;
+            this.btnSmsMng.Iconimage_right = null;
+            this.btnSmsMng.Iconimage_right_Selected = null;
+            this.btnSmsMng.Iconimage_Selected = null;
+            this.btnSmsMng.IconMarginLeft = 0;
+            this.btnSmsMng.IconMarginRight = 0;
+            this.btnSmsMng.IconRightVisible = true;
+            this.btnSmsMng.IconRightZoom = 0D;
+            this.btnSmsMng.IconVisible = true;
+            this.btnSmsMng.IconZoom = 60D;
+            this.btnSmsMng.IsTab = true;
+            this.btnSmsMng.Location = new System.Drawing.Point(0, 334);
+            this.btnSmsMng.Name = "btnSmsMng";
+            this.btnSmsMng.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.btnSmsMng.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.btnSmsMng.OnHoverTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.btnSmsMng.selected = false;
+            this.btnSmsMng.Size = new System.Drawing.Size(278, 48);
+            this.btnSmsMng.TabIndex = 5;
+            this.btnSmsMng.Tag = "Cn";
+            this.btnSmsMng.Text = "              SMS Management";
+            this.btnSmsMng.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnSmsMng.Textcolor = System.Drawing.Color.Silver;
+            this.btnSmsMng.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSmsMng.Click += new System.EventHandler(this.btnSmsMng_Click);
+            // 
+            // btnEmailMng
+            // 
+            this.btnEmailMng.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
+            this.btnEmailMng.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnEmailMng.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.btnEmailMng.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnEmailMng.BorderRadius = 0;
+            this.btnEmailMng.ButtonText = "              Email Management";
+            this.btnEmailMng.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.PanelAnimator2.SetDecoration(this.btnEmailMng, BunifuAnimatorNS.DecorationType.None);
+            this.LogoAnimator.SetDecoration(this.btnEmailMng, BunifuAnimatorNS.DecorationType.None);
+            this.PanelAnimator.SetDecoration(this.btnEmailMng, BunifuAnimatorNS.DecorationType.None);
+            this.btnEmailMng.DisabledColor = System.Drawing.Color.Gray;
+            this.btnEmailMng.Iconcolor = System.Drawing.Color.Transparent;
+            this.btnEmailMng.Iconimage = global::SMS_.Properties.Resources.Email_48px;
+            this.btnEmailMng.Iconimage_right = null;
+            this.btnEmailMng.Iconimage_right_Selected = null;
+            this.btnEmailMng.Iconimage_Selected = null;
+            this.btnEmailMng.IconMarginLeft = 0;
+            this.btnEmailMng.IconMarginRight = 0;
+            this.btnEmailMng.IconRightVisible = true;
+            this.btnEmailMng.IconRightZoom = 0D;
+            this.btnEmailMng.IconVisible = true;
+            this.btnEmailMng.IconZoom = 60D;
+            this.btnEmailMng.IsTab = true;
+            this.btnEmailMng.Location = new System.Drawing.Point(0, 388);
+            this.btnEmailMng.Name = "btnEmailMng";
+            this.btnEmailMng.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.btnEmailMng.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.btnEmailMng.OnHoverTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.btnEmailMng.selected = false;
+            this.btnEmailMng.Size = new System.Drawing.Size(278, 48);
+            this.btnEmailMng.TabIndex = 6;
+            this.btnEmailMng.Tag = "Cn";
+            this.btnEmailMng.Text = "              Email Management";
+            this.btnEmailMng.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnEmailMng.Textcolor = System.Drawing.Color.Silver;
+            this.btnEmailMng.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEmailMng.Click += new System.EventHandler(this.btnEmailMng_Click);
+            // 
+            // bunifuFlatButton1
+            // 
+            this.bunifuFlatButton1.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
+            this.bunifuFlatButton1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.bunifuFlatButton1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.bunifuFlatButton1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.bunifuFlatButton1.BorderRadius = 0;
+            this.bunifuFlatButton1.ButtonText = "              About";
+            this.bunifuFlatButton1.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.PanelAnimator2.SetDecoration(this.bunifuFlatButton1, BunifuAnimatorNS.DecorationType.None);
+            this.LogoAnimator.SetDecoration(this.bunifuFlatButton1, BunifuAnimatorNS.DecorationType.None);
+            this.PanelAnimator.SetDecoration(this.bunifuFlatButton1, BunifuAnimatorNS.DecorationType.None);
+            this.bunifuFlatButton1.DisabledColor = System.Drawing.Color.Gray;
+            this.bunifuFlatButton1.Iconcolor = System.Drawing.Color.Transparent;
+            this.bunifuFlatButton1.Iconimage = global::SMS_.Properties.Resources.High_Importance_48px;
+            this.bunifuFlatButton1.Iconimage_right = null;
+            this.bunifuFlatButton1.Iconimage_right_Selected = null;
+            this.bunifuFlatButton1.Iconimage_Selected = null;
+            this.bunifuFlatButton1.IconMarginLeft = 0;
+            this.bunifuFlatButton1.IconMarginRight = 0;
+            this.bunifuFlatButton1.IconRightVisible = true;
+            this.bunifuFlatButton1.IconRightZoom = 0D;
+            this.bunifuFlatButton1.IconVisible = true;
+            this.bunifuFlatButton1.IconZoom = 60D;
+            this.bunifuFlatButton1.IsTab = true;
+            this.bunifuFlatButton1.Location = new System.Drawing.Point(0, 496);
+            this.bunifuFlatButton1.Name = "bunifuFlatButton1";
+            this.bunifuFlatButton1.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.bunifuFlatButton1.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
+            this.bunifuFlatButton1.OnHoverTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
+            this.bunifuFlatButton1.selected = false;
+            this.bunifuFlatButton1.Size = new System.Drawing.Size(278, 48);
+            this.bunifuFlatButton1.TabIndex = 11;
+            this.bunifuFlatButton1.Tag = "Cn";
+            this.bunifuFlatButton1.Text = "              About";
+            this.bunifuFlatButton1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.bunifuFlatButton1.Textcolor = System.Drawing.Color.Silver;
+            this.bunifuFlatButton1.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuFlatButton1.Click += new System.EventHandler(this.bunifuFlatButton1_Click);
             // 
             // btnMenu
             // 
@@ -188,47 +311,6 @@
             this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.logo.TabIndex = 0;
             this.logo.TabStop = false;
-            // 
-            // btnSendWhatsAppMsg
-            // 
-            this.btnSendWhatsAppMsg.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
-            this.btnSendWhatsAppMsg.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnSendWhatsAppMsg.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnSendWhatsAppMsg.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnSendWhatsAppMsg.BorderRadius = 0;
-            this.btnSendWhatsAppMsg.ButtonText = "              Send WhatsApp Message";
-            this.btnSendWhatsAppMsg.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.PanelAnimator2.SetDecoration(this.btnSendWhatsAppMsg, BunifuAnimatorNS.DecorationType.None);
-            this.LogoAnimator.SetDecoration(this.btnSendWhatsAppMsg, BunifuAnimatorNS.DecorationType.None);
-            this.PanelAnimator.SetDecoration(this.btnSendWhatsAppMsg, BunifuAnimatorNS.DecorationType.None);
-            this.btnSendWhatsAppMsg.DisabledColor = System.Drawing.Color.Gray;
-            this.btnSendWhatsAppMsg.Iconcolor = System.Drawing.Color.Transparent;
-            this.btnSendWhatsAppMsg.Iconimage = global::SMS_.Properties.Resources.WhatsApp_48px;
-            this.btnSendWhatsAppMsg.Iconimage_right = null;
-            this.btnSendWhatsAppMsg.Iconimage_right_Selected = null;
-            this.btnSendWhatsAppMsg.Iconimage_Selected = null;
-            this.btnSendWhatsAppMsg.IconMarginLeft = 0;
-            this.btnSendWhatsAppMsg.IconMarginRight = 0;
-            this.btnSendWhatsAppMsg.IconRightVisible = true;
-            this.btnSendWhatsAppMsg.IconRightZoom = 0D;
-            this.btnSendWhatsAppMsg.IconVisible = true;
-            this.btnSendWhatsAppMsg.IconZoom = 60D;
-            this.btnSendWhatsAppMsg.IsTab = true;
-            this.btnSendWhatsAppMsg.Location = new System.Drawing.Point(0, 422);
-            this.btnSendWhatsAppMsg.Name = "btnSendWhatsAppMsg";
-            this.btnSendWhatsAppMsg.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnSendWhatsAppMsg.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnSendWhatsAppMsg.OnHoverTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.btnSendWhatsAppMsg.selected = false;
-            this.btnSendWhatsAppMsg.Size = new System.Drawing.Size(278, 48);
-            this.btnSendWhatsAppMsg.TabIndex = 10;
-            this.btnSendWhatsAppMsg.Tag = "Cn";
-            this.btnSendWhatsAppMsg.Text = "              Send WhatsApp Message";
-            this.btnSendWhatsAppMsg.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSendWhatsAppMsg.Textcolor = System.Drawing.Color.Silver;
-            this.btnSendWhatsAppMsg.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSendWhatsAppMsg.Click += new System.EventHandler(this.btnSendWhatsAppMsg_Click);
             // 
             // btnContactMng
             // 
@@ -296,7 +378,7 @@
             this.btnSetting.IconVisible = true;
             this.btnSetting.IconZoom = 60D;
             this.btnSetting.IsTab = true;
-            this.btnSetting.Location = new System.Drawing.Point(0, 471);
+            this.btnSetting.Location = new System.Drawing.Point(0, 442);
             this.btnSetting.Name = "btnSetting";
             this.btnSetting.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
             this.btnSetting.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
@@ -310,46 +392,6 @@
             this.btnSetting.Textcolor = System.Drawing.Color.Silver;
             this.btnSetting.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSetting.Click += new System.EventHandler(this.btnSetting_Click);
-            // 
-            // btnSmsMng
-            // 
-            this.btnSmsMng.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
-            this.btnSmsMng.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnSmsMng.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnSmsMng.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnSmsMng.BorderRadius = 0;
-            this.btnSmsMng.ButtonText = "              SMS Management";
-            this.btnSmsMng.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.PanelAnimator2.SetDecoration(this.btnSmsMng, BunifuAnimatorNS.DecorationType.None);
-            this.LogoAnimator.SetDecoration(this.btnSmsMng, BunifuAnimatorNS.DecorationType.None);
-            this.PanelAnimator.SetDecoration(this.btnSmsMng, BunifuAnimatorNS.DecorationType.None);
-            this.btnSmsMng.DisabledColor = System.Drawing.Color.Gray;
-            this.btnSmsMng.Iconcolor = System.Drawing.Color.Transparent;
-            this.btnSmsMng.Iconimage = global::SMS_.Properties.Resources.SMS_48px;
-            this.btnSmsMng.Iconimage_right = null;
-            this.btnSmsMng.Iconimage_right_Selected = null;
-            this.btnSmsMng.Iconimage_Selected = null;
-            this.btnSmsMng.IconMarginLeft = 0;
-            this.btnSmsMng.IconMarginRight = 0;
-            this.btnSmsMng.IconRightVisible = true;
-            this.btnSmsMng.IconRightZoom = 0D;
-            this.btnSmsMng.IconVisible = true;
-            this.btnSmsMng.IconZoom = 60D;
-            this.btnSmsMng.IsTab = true;
-            this.btnSmsMng.Location = new System.Drawing.Point(0, 226);
-            this.btnSmsMng.Name = "btnSmsMng";
-            this.btnSmsMng.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnSmsMng.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnSmsMng.OnHoverTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.btnSmsMng.selected = false;
-            this.btnSmsMng.Size = new System.Drawing.Size(278, 48);
-            this.btnSmsMng.TabIndex = 5;
-            this.btnSmsMng.Tag = "Cn";
-            this.btnSmsMng.Text = "              SMS Management";
-            this.btnSmsMng.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSmsMng.Textcolor = System.Drawing.Color.Silver;
-            this.btnSmsMng.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             // 
             // btnSendMail
             // 
@@ -377,7 +419,7 @@
             this.btnSendMail.IconVisible = true;
             this.btnSendMail.IconZoom = 60D;
             this.btnSendMail.IsTab = true;
-            this.btnSendMail.Location = new System.Drawing.Point(0, 373);
+            this.btnSendMail.Location = new System.Drawing.Point(0, 280);
             this.btnSendMail.Name = "btnSendMail";
             this.btnSendMail.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
             this.btnSendMail.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
@@ -433,46 +475,6 @@
             this.btnCompanyMng.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCompanyMng.Click += new System.EventHandler(this.btnCompanyMng_Click);
             // 
-            // btnEmailMng
-            // 
-            this.btnEmailMng.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
-            this.btnEmailMng.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnEmailMng.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnEmailMng.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnEmailMng.BorderRadius = 0;
-            this.btnEmailMng.ButtonText = "              Email Management";
-            this.btnEmailMng.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.PanelAnimator2.SetDecoration(this.btnEmailMng, BunifuAnimatorNS.DecorationType.None);
-            this.LogoAnimator.SetDecoration(this.btnEmailMng, BunifuAnimatorNS.DecorationType.None);
-            this.PanelAnimator.SetDecoration(this.btnEmailMng, BunifuAnimatorNS.DecorationType.None);
-            this.btnEmailMng.DisabledColor = System.Drawing.Color.Gray;
-            this.btnEmailMng.Iconcolor = System.Drawing.Color.Transparent;
-            this.btnEmailMng.Iconimage = global::SMS_.Properties.Resources.Email_48px;
-            this.btnEmailMng.Iconimage_right = null;
-            this.btnEmailMng.Iconimage_right_Selected = null;
-            this.btnEmailMng.Iconimage_Selected = null;
-            this.btnEmailMng.IconMarginLeft = 0;
-            this.btnEmailMng.IconMarginRight = 0;
-            this.btnEmailMng.IconRightVisible = true;
-            this.btnEmailMng.IconRightZoom = 0D;
-            this.btnEmailMng.IconVisible = true;
-            this.btnEmailMng.IconZoom = 60D;
-            this.btnEmailMng.IsTab = true;
-            this.btnEmailMng.Location = new System.Drawing.Point(0, 275);
-            this.btnEmailMng.Name = "btnEmailMng";
-            this.btnEmailMng.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnEmailMng.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
-            this.btnEmailMng.OnHoverTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(186)))), ((int)(((byte)(146)))));
-            this.btnEmailMng.selected = false;
-            this.btnEmailMng.Size = new System.Drawing.Size(278, 48);
-            this.btnEmailMng.TabIndex = 6;
-            this.btnEmailMng.Tag = "Cn";
-            this.btnEmailMng.Text = "              Email Management";
-            this.btnEmailMng.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnEmailMng.Textcolor = System.Drawing.Color.Silver;
-            this.btnEmailMng.TextFont = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            // 
             // btnSendSms
             // 
             this.btnSendSms.Activecolor = System.Drawing.Color.FromArgb(((int)(((byte)(1)))), ((int)(((byte)(102)))), ((int)(((byte)(207)))));
@@ -499,7 +501,7 @@
             this.btnSendSms.IconVisible = true;
             this.btnSendSms.IconZoom = 60D;
             this.btnSendSms.IsTab = true;
-            this.btnSendSms.Location = new System.Drawing.Point(0, 324);
+            this.btnSendSms.Location = new System.Drawing.Point(0, 231);
             this.btnSendSms.Name = "btnSendSms";
             this.btnSendSms.Normalcolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
             this.btnSendSms.OnHovercolor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(32)))), ((int)(((byte)(39)))));
@@ -559,22 +561,22 @@
             // 
             this.PanelAnimator.AnimationType = BunifuAnimatorNS.AnimationType.Mosaic;
             this.PanelAnimator.Cursor = null;
-            animation14.AnimateOnlyDifferences = true;
-            animation14.BlindCoeff = ((System.Drawing.PointF)(resources.GetObject("animation14.BlindCoeff")));
-            animation14.LeafCoeff = 0F;
-            animation14.MaxTime = 1F;
-            animation14.MinTime = 0F;
-            animation14.MosaicCoeff = ((System.Drawing.PointF)(resources.GetObject("animation14.MosaicCoeff")));
-            animation14.MosaicShift = ((System.Drawing.PointF)(resources.GetObject("animation14.MosaicShift")));
-            animation14.MosaicSize = 20;
-            animation14.Padding = new System.Windows.Forms.Padding(30);
-            animation14.RotateCoeff = 0F;
-            animation14.RotateLimit = 0F;
-            animation14.ScaleCoeff = ((System.Drawing.PointF)(resources.GetObject("animation14.ScaleCoeff")));
-            animation14.SlideCoeff = ((System.Drawing.PointF)(resources.GetObject("animation14.SlideCoeff")));
-            animation14.TimeCoeff = 0F;
-            animation14.TransparencyCoeff = 0F;
-            this.PanelAnimator.DefaultAnimation = animation14;
+            animation4.AnimateOnlyDifferences = true;
+            animation4.BlindCoeff = ((System.Drawing.PointF)(resources.GetObject("animation4.BlindCoeff")));
+            animation4.LeafCoeff = 0F;
+            animation4.MaxTime = 1F;
+            animation4.MinTime = 0F;
+            animation4.MosaicCoeff = ((System.Drawing.PointF)(resources.GetObject("animation4.MosaicCoeff")));
+            animation4.MosaicShift = ((System.Drawing.PointF)(resources.GetObject("animation4.MosaicShift")));
+            animation4.MosaicSize = 20;
+            animation4.Padding = new System.Windows.Forms.Padding(30);
+            animation4.RotateCoeff = 0F;
+            animation4.RotateLimit = 0F;
+            animation4.ScaleCoeff = ((System.Drawing.PointF)(resources.GetObject("animation4.ScaleCoeff")));
+            animation4.SlideCoeff = ((System.Drawing.PointF)(resources.GetObject("animation4.SlideCoeff")));
+            animation4.TimeCoeff = 0F;
+            animation4.TransparencyCoeff = 0F;
+            this.PanelAnimator.DefaultAnimation = animation4;
             // 
             // MainPanel
             // 
@@ -584,7 +586,7 @@
             this.MainPanel.Dock = System.Windows.Forms.DockStyle.Fill;
             this.MainPanel.Location = new System.Drawing.Point(278, 39);
             this.MainPanel.Name = "MainPanel";
-            this.MainPanel.Size = new System.Drawing.Size(1029, 567);
+            this.MainPanel.Size = new System.Drawing.Size(1027, 567);
             this.MainPanel.TabIndex = 13;
             this.MainPanel.Paint += new System.Windows.Forms.PaintEventHandler(this.MainPanel_Paint);
             // 
@@ -592,50 +594,50 @@
             // 
             this.LogoAnimator.AnimationType = BunifuAnimatorNS.AnimationType.ScaleAndRotate;
             this.LogoAnimator.Cursor = null;
-            animation13.AnimateOnlyDifferences = true;
-            animation13.BlindCoeff = ((System.Drawing.PointF)(resources.GetObject("animation13.BlindCoeff")));
-            animation13.LeafCoeff = 0F;
-            animation13.MaxTime = 1F;
-            animation13.MinTime = 0F;
-            animation13.MosaicCoeff = ((System.Drawing.PointF)(resources.GetObject("animation13.MosaicCoeff")));
-            animation13.MosaicShift = ((System.Drawing.PointF)(resources.GetObject("animation13.MosaicShift")));
-            animation13.MosaicSize = 0;
-            animation13.Padding = new System.Windows.Forms.Padding(30);
-            animation13.RotateCoeff = 0.5F;
-            animation13.RotateLimit = 0.2F;
-            animation13.ScaleCoeff = ((System.Drawing.PointF)(resources.GetObject("animation13.ScaleCoeff")));
-            animation13.SlideCoeff = ((System.Drawing.PointF)(resources.GetObject("animation13.SlideCoeff")));
-            animation13.TimeCoeff = 0F;
-            animation13.TransparencyCoeff = 0F;
-            this.LogoAnimator.DefaultAnimation = animation13;
+            animation5.AnimateOnlyDifferences = true;
+            animation5.BlindCoeff = ((System.Drawing.PointF)(resources.GetObject("animation5.BlindCoeff")));
+            animation5.LeafCoeff = 0F;
+            animation5.MaxTime = 1F;
+            animation5.MinTime = 0F;
+            animation5.MosaicCoeff = ((System.Drawing.PointF)(resources.GetObject("animation5.MosaicCoeff")));
+            animation5.MosaicShift = ((System.Drawing.PointF)(resources.GetObject("animation5.MosaicShift")));
+            animation5.MosaicSize = 0;
+            animation5.Padding = new System.Windows.Forms.Padding(30);
+            animation5.RotateCoeff = 0.5F;
+            animation5.RotateLimit = 0.2F;
+            animation5.ScaleCoeff = ((System.Drawing.PointF)(resources.GetObject("animation5.ScaleCoeff")));
+            animation5.SlideCoeff = ((System.Drawing.PointF)(resources.GetObject("animation5.SlideCoeff")));
+            animation5.TimeCoeff = 0F;
+            animation5.TransparencyCoeff = 0F;
+            this.LogoAnimator.DefaultAnimation = animation5;
             // 
             // PanelAnimator2
             // 
             this.PanelAnimator2.AnimationType = BunifuAnimatorNS.AnimationType.HorizSlide;
             this.PanelAnimator2.Cursor = null;
-            animation15.AnimateOnlyDifferences = true;
-            animation15.BlindCoeff = ((System.Drawing.PointF)(resources.GetObject("animation15.BlindCoeff")));
-            animation15.LeafCoeff = 0F;
-            animation15.MaxTime = 1F;
-            animation15.MinTime = 0F;
-            animation15.MosaicCoeff = ((System.Drawing.PointF)(resources.GetObject("animation15.MosaicCoeff")));
-            animation15.MosaicShift = ((System.Drawing.PointF)(resources.GetObject("animation15.MosaicShift")));
-            animation15.MosaicSize = 0;
-            animation15.Padding = new System.Windows.Forms.Padding(0);
-            animation15.RotateCoeff = 0F;
-            animation15.RotateLimit = 0F;
-            animation15.ScaleCoeff = ((System.Drawing.PointF)(resources.GetObject("animation15.ScaleCoeff")));
-            animation15.SlideCoeff = ((System.Drawing.PointF)(resources.GetObject("animation15.SlideCoeff")));
-            animation15.TimeCoeff = 0F;
-            animation15.TransparencyCoeff = 0F;
-            this.PanelAnimator2.DefaultAnimation = animation15;
+            animation6.AnimateOnlyDifferences = true;
+            animation6.BlindCoeff = ((System.Drawing.PointF)(resources.GetObject("animation6.BlindCoeff")));
+            animation6.LeafCoeff = 0F;
+            animation6.MaxTime = 1F;
+            animation6.MinTime = 0F;
+            animation6.MosaicCoeff = ((System.Drawing.PointF)(resources.GetObject("animation6.MosaicCoeff")));
+            animation6.MosaicShift = ((System.Drawing.PointF)(resources.GetObject("animation6.MosaicShift")));
+            animation6.MosaicSize = 0;
+            animation6.Padding = new System.Windows.Forms.Padding(0);
+            animation6.RotateCoeff = 0F;
+            animation6.RotateLimit = 0F;
+            animation6.ScaleCoeff = ((System.Drawing.PointF)(resources.GetObject("animation6.ScaleCoeff")));
+            animation6.SlideCoeff = ((System.Drawing.PointF)(resources.GetObject("animation6.SlideCoeff")));
+            animation6.TimeCoeff = 0F;
+            animation6.TransparencyCoeff = 0F;
+            this.PanelAnimator2.DefaultAnimation = animation6;
             // 
             // frmMenu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(49)))), ((int)(((byte)(61)))));
-            this.ClientSize = new System.Drawing.Size(1307, 606);
+            this.ClientSize = new System.Drawing.Size(1305, 606);
             this.Controls.Add(this.MainPanel);
             this.Controls.Add(this.panelMenu);
             this.Controls.Add(this.header);
@@ -644,7 +646,7 @@
             this.PanelAnimator2.SetDecoration(this, BunifuAnimatorNS.DecorationType.None);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frmMenu";
-            this.Opacity = 0.9D;
+            this.Opacity = 0.97D;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "SMS+";
             this.header.ResumeLayout(false);
@@ -669,18 +671,18 @@
         private ns1.BunifuFlatButton btnEmailMng;
         private ns1.BunifuFlatButton btnSmsMng;
         private ns1.BunifuFlatButton btnCompanyMng;
-        private ns1.BunifuFlatButton btnSendWhatsAppMsg;
         private ns1.BunifuDragControl bunifuDragControl1;
-        private System.Windows.Forms.Panel panelMenu;
         private System.Windows.Forms.Panel header;
         private ns1.BunifuCustomLabel bunifuCustomLabel1;
-        private ns1.BunifuImageButton btnMenu;
-        private System.Windows.Forms.PictureBox logo;
         private System.Windows.Forms.PictureBox pictureBox2;
         private ns1.BunifuImageButton bunifuImageButton2;
-        private BunifuAnimatorNS.BunifuTransition LogoAnimator;
-        private BunifuAnimatorNS.BunifuTransition PanelAnimator;
-        private BunifuAnimatorNS.BunifuTransition PanelAnimator2;
         public System.Windows.Forms.Panel MainPanel;
+        private ns1.BunifuFlatButton bunifuFlatButton1;
+        public System.Windows.Forms.Panel panelMenu;
+        public ns1.BunifuImageButton btnMenu;
+        public System.Windows.Forms.PictureBox logo;
+        public BunifuAnimatorNS.BunifuTransition LogoAnimator;
+        public BunifuAnimatorNS.BunifuTransition PanelAnimator;
+        public BunifuAnimatorNS.BunifuTransition PanelAnimator2;
     }
 }

@@ -17,7 +17,8 @@ namespace SMS_
     {
         public static ClsUser user = new ClsUser();
         public static string port = null;
-
+        public static string email = null;
+        public static string passwordEmail = null;
 
     }
 }

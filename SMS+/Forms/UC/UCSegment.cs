@@ -194,11 +194,10 @@ namespace SMS_.Forms.UC
         private void btnDeleteContactFromSeg_Click(object sender, EventArgs e)
         {
 
-            if (dgvAllContact.Rows.Count != 0)
+            if (dgvContactOfSegment.Rows.Count != 0 )
             {
-                int res = segment.DeleteContactFromSegment(int.Parse(dgvAllContact.CurrentRow.Cells[0].Value.ToString()), segment.SegmentID1);
+                int res = segment.DeleteContactFromSegment(int.Parse(dgvContactOfSegment.CurrentRow.Cells[0].Value.ToString()), segment.SegmentID1);
                 dgvContactOfSegment.DataSource = segment.GetContactOfSegment(segment.SegmentID1);
-                MessageBox.Show(res.ToString());
             }
         }
     }

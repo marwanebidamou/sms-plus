@@ -26,7 +26,7 @@ namespace SMS_
                 }
                 if (c is BunifuDatepicker)
                 {
-                    ((BunifuDatepicker)c).ResetText();
+                    ((BunifuDatepicker)c).Value = new DateTime(1990, 1, 1);
                 }
 
                 

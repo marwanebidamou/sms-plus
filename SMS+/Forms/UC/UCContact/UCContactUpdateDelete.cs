@@ -26,6 +26,7 @@ namespace SMS_.Forms.UC.UCContact
 
         private void btnRefresh_Click(object sender, EventArgs e)
         {
+            txtSearch.Text = "";
             dgv.DataSource = c.GetAllContact();
         }
 

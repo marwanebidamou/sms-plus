@@ -61,6 +61,15 @@ namespace SMS_.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Personalise Your Message\nN.
+        /// </summary>
+        internal static string AboutTxt {
+            get {
+                return ResourceManager.GetString("AboutTxt", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
         internal static System.Drawing.Bitmap Add_User_Male_48px {
@@ -163,6 +172,16 @@ namespace SMS_.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Domain_96px_1 {
+            get {
+                object obj = ResourceManager.GetObject("Domain_96px_1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Double_Down_48px {
             get {
                 object obj = ResourceManager.GetObject("Double Down_48px", resourceCulture);
@@ -243,9 +262,59 @@ namespace SMS_.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Facebook_96px_1 {
+            get {
+                object obj = ResourceManager.GetObject("Facebook_96px_1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gmail_96px_1 {
+            get {
+                object obj = ResourceManager.GetObject("Gmail_96px_1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gmail_96px_3 {
+            get {
+                object obj = ResourceManager.GetObject("Gmail_96px_3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap High_Importance_48px {
+            get {
+                object obj = ResourceManager.GetObject("High Importance_48px", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Link_Company_Parent_48px_1 {
             get {
                 object obj = ResourceManager.GetObject("Link Company Parent_48px_1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap LinkedIn_96px {
+            get {
+                object obj = ResourceManager.GetObject("LinkedIn_96px", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -266,6 +335,16 @@ namespace SMS_.Properties {
         internal static System.Drawing.Bitmap New_Message_48px {
             get {
                 object obj = ResourceManager.GetObject("New Message_48px", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Phone_96px_1 {
+            get {
+                object obj = ResourceManager.GetObject("Phone_96px_1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -406,6 +485,16 @@ namespace SMS_.Properties {
         internal static System.Drawing.Bitmap WhatsApp_48px {
             get {
                 object obj = ResourceManager.GetObject("WhatsApp_48px", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_48px1 {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp_48px1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -16,11 +16,17 @@ namespace SMS_
         SerialPort serialport = new SerialPort();
         DataAccessLayer dal = new DataAccessLayer();
         public static DataTable dtsms = null;
+        public SendSMS(DataTable dt)
+        {
+            dtsms = dt;
+        }
         private bool sendSMS(string phone, string msg)
         {
             try
             {
-                serialport.PortName = "COM6";
+                phone = phone.Replace("00212 6 ", "06");
+                phone = phone.Replace(" ", "");
+                serialport.PortName = Session.port.ToString();
                 //serialport.ReadTimeout = 2000; //Not important
                 serialport.Open();
                 //serialport.Write("AT\r");//Not important
@@ -30,14 +36,17 @@ namespace SMS_
                 System.Threading.Thread.Sleep(2000);
                 serialport.Write(msg + "\x1A");
                 serialport.Close();
+                //MessageBox.Show("true");
+                //MessageBox.Show(phone);
                 return true;
             }
-            catch
+            catch (Exception ex)
             {
+                MessageBox.Show("Error : "+ex.Message);
                 return false;
             }
         }
-        public void sendSMSByMass(string msg, string obj, int compagne)
+        public  void SendSMSByMass(string msg, string obj, int compagne)
         {
             /*@UserID        int                  ,
             @SmsSubject                NVARCHAR(500)         ,
@@ -45,6 +54,11 @@ namespace SMS_
            @PhoneNumber        NVARCHAR(20),
            @ContactId int,
            @CompanyID int*/
+            if (Session.port == null)
+            {
+                MessageBox.Show("Select Modem in Setting Form First");
+                return;
+            }
             for (int i = 0; i < dtsms.Rows.Count; i++)
             {
                 sendSMS(dtsms.Rows[i]["Number Phone"].ToString(), msg);
@@ -61,9 +75,9 @@ namespace SMS_
                 para[4].Value = dtsms.Rows[i]["ID"].ToString();
                 para[5] = new SqlParameter("@CompanyID", SqlDbType.Int);
                 para[5].Value = compagne;
-                dal.ExecuteCommande("PS_AddSSMS", para);
+                dal.ExecuteCommande("AddSMS", para);
             }
-            MessageBox.Show("Envoie termine avec success");
+            MessageBox.Show("The message has been sent sucsessfuly");
         }
 
         #region Open and Close Ports 

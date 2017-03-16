@@ -110,5 +110,21 @@ namespace SMS_.Forms.UC.UCContact
                 MessageBox.Show("You can't send sms ! the result of search is empty", "Empty result", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
             }
         }
+
+        private void btnSendEmail_Click(object sender, EventArgs e)
+        {
+
+            if (dtResult.Rows.Count != 0)
+            {
+                UCSendEmail uc = new UCSendEmail(dtResult);
+                frmMenu.getMain.MainPanel.Controls.Clear();
+                frmMenu.getMain.MainPanel.Controls.Add(uc);
+
+            }
+            else
+            {
+                MessageBox.Show("You can't send sms ! the result of search is empty", "Empty result", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+            }
+        }
     }
 }

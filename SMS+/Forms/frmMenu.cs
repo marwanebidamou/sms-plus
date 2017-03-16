@@ -19,6 +19,9 @@ namespace SMS_.Forms
             {
                 frmMain = this;
             }
+            UC.UCSetting uc = new UC.UCSetting();
+            MainPanel.Controls.Add(uc);
+           
 
         }
         public static frmMenu frmMain;
@@ -44,6 +47,13 @@ namespace SMS_.Forms
             UC.UCContact.UCContacts uc = new UC.UCContact.UCContacts();
             MainPanel.Controls.Clear();
             MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
 
         private void bunifuImageButton2_Click(object sender, EventArgs e)
@@ -83,6 +93,13 @@ namespace SMS_.Forms
             UC.UCSegment uc = new UC.UCSegment();
             MainPanel.Controls.Clear();
             MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
 
         private void btnCompanyMng_Click(object sender, EventArgs e)
@@ -90,13 +107,18 @@ namespace SMS_.Forms
             UC.UCompany uc = new UC.UCompany();
             MainPanel.Controls.Clear();
             MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
 
         private void btnSendWhatsAppMsg_Click(object sender, EventArgs e)
         {
-            UC.UCContact.UCSendWhatsApp uc = new UC.UCContact.UCSendWhatsApp();
-            MainPanel.Controls.Clear();
-            MainPanel.Controls.Add(uc);
+            
         }
 
         private void btnSendSms_Click(object sender, EventArgs e)
@@ -104,13 +126,27 @@ namespace SMS_.Forms
             UC.UCSendSMS uc = new UC.UCSendSMS(null);
             MainPanel.Controls.Clear();
             MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
 
         private void btnSendMail_Click(object sender, EventArgs e)
         {
-            UC.UCSendEmail uc = new UC.UCSendEmail();
+            UC.UCSendEmail uc = new UC.UCSendEmail(null);
             MainPanel.Controls.Clear();
             MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
 
         private void btnSetting_Click(object sender, EventArgs e)
@@ -118,11 +154,60 @@ namespace SMS_.Forms
             UC.UCSetting uc = new UC.UCSetting();
             MainPanel.Controls.Clear();
             MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
 
         private void header_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void btnSmsMng_Click(object sender, EventArgs e)
+        {
+            UC.UCSmsMng uc = new UC.UCSmsMng();
+            MainPanel.Controls.Clear();
+            MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
+        }
+
+        private void btnEmailMng_Click(object sender, EventArgs e)
+        {
+            UC.UCMailMng uc = new UC.UCMailMng();
+            MainPanel.Controls.Clear();
+            MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
+        }
+
+        private void bunifuFlatButton1_Click(object sender, EventArgs e)
+        {
+            UC.UCAbout uc = new UC.UCAbout();
+            MainPanel.Controls.Clear();
+            MainPanel.Controls.Add(uc);
+            if (panelMenu.Width != 50)
+            {
+                LogoAnimator.Hide(logo);
+                panelMenu.Visible = false;
+                panelMenu.Width = 50;
+                PanelAnimator.ShowSync(panelMenu);
+            }
         }
     }
 }

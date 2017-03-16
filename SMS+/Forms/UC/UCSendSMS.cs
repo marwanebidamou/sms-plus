@@ -16,14 +16,11 @@ namespace SMS_.Forms.UC
         DataTable dtSend = new DataTable();
         ClsContact contact = new ClsContact();
         ClsSegment segSearch = new ClsSegment();
+        DataTable ext = new DataTable();
         public UCSendSMS(DataTable dts)
         {
             InitializeComponent();
-            if (dts!=null)
-            {
-                MessageBox.Show(dts.Rows.Count.ToString());
-                this.dgvSend.DataSource = dts;
-            }
+            ext = dts;
             
         }
 
@@ -92,15 +89,35 @@ namespace SMS_.Forms.UC
                 cmbSeg.AddItem(dr["Name"].ToString());
             }
             cmbSeg.selectedIndex = 0;
+            //***************************************************************************
+            ClsCompany cm = new ClsCompany();
+            DataTable dtc = new DataTable();
+            dtc = cm.GetAllCompany();
+            cmbCompany.AddItem("Select a Company");
+            foreach (DataRow dr in dtc.Rows)
+            {
+                cmbCompany.AddItem(dr["Company Name"].ToString());
+            }
+            cmbCompany.selectedIndex = 0;
+            //***************************************************************************
+
             dtSource = contact.GetAllContact();
             dgvContactSearch.DataSource = dtSource;
             dtSend = dtSource.Clone();
-            foreach (DataGridViewColumn dgvCol in dgvContactSearch.Columns)
-            {
-                if (dgvSend.Visible) dgvSend.Columns.Add((DataGridViewColumn)dgvCol.Clone());
+            //foreach (DataGridViewColumn dgvCol in dgvContactSearch.Columns)
+            //{
+            //    if (dgvSend.Visible) dgvSend.Columns.Add((DataGridViewColumn)dgvCol.Clone());
+            //}
+            if (ext != null)
+            {                
+                this.dtSend= ext;
             }
+
+            dgvSend.DataSource = dtSend;
             dgvContactSearch.Columns[0].Visible = false;
             dgvSend.Columns[0].Visible = false;
+            dgvContactSearch.Columns[8].Visible = false;
+            dgvSend.Columns[8].Visible = false;
         }
 
         private void cmbSeg_onItemSelected(object sender, EventArgs e)
@@ -135,13 +152,27 @@ namespace SMS_.Forms.UC
 
         private void btnAddNumberPhone_Click(object sender, EventArgs e)
         {
-            dtSend.Rows.Add(null, null, null, null, txtTel.Text,null,null,null,null);
-            dgvSend.DataSource = dtSource;
+            if (txtTel.TextLength==19)
+            {
+                dtSend.Rows.Add(null, null, null, null, txtTel.Text, null, null, null, null);
+                dgvSend.DataSource = dtSend;
+            }
+
         }
 
         private void btnSend_Click(object sender, EventArgs e)
         {
-
+            SendSMS sms = new SendSMS(dtSend);
+            ClsCompany cm = new ClsCompany();
+            if (cmbCompany.selectedIndex==0)
+            {                
+                sms.SendSMSByMass(txtSms.Text, txtObject.Text, -1);
+            }
+            else
+            {
+                sms.SendSMSByMass(txtSms.Text, txtObject.Text, cm.GetCompanybyName(cmbCompany.selectedValue.ToString()).CompanyId);
+            }
+            //sms.SendSMSByMass(txtSms.Text,txtObject.Text,)
         }
     }
 }

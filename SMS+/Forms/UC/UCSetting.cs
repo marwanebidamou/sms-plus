@@ -54,6 +54,11 @@ namespace SMS_.Forms.UC
             cmbModem.ValueMember = "AttachedTo";
             cmbModem.DisplayMember = "Caption";
             dgvUsers.Columns[0].Visible = false;
+            if (Session.email != null && Session.passwordEmail != null)
+            {
+                txtSelectedEmail.Text = Session.email;
+                txtPasswordSEmail.Text = Session.passwordEmail;
+            }
         }
 
 
@@ -124,6 +129,12 @@ namespace SMS_.Forms.UC
         private void cmbModem_SelectedIndexChanged(object sender, EventArgs e)
         {
             Session.port = cmbModem.SelectedValue.ToString();
+        }
+
+        private void btnSaveEmail_Click(object sender, EventArgs e)
+        {
+            Session.email = txtSelectedEmail.Text;
+            Session.passwordEmail =  txtPasswordSEmail.Text;
         }
     }
 }
